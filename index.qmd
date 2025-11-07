@@ -1,0 +1,50 @@
+---
+title: Making GUI data analysis reproducible with Python
+author: Isabel Zimmerman | Senior Software Engineer | Posit, PBC
+format: revealjs
+---
+
+## Who am I?
+
+share a really cool project i worked on in Python recently
+
+## Code first data science
+
+- outlasts
+- shareable
+- reproducible
+
+## The problem: not as fast/easy to visualize
+
+- game of telephone, "i go to bed at ten" -> "i gotta bat in"
+
+## A beautiful data explorer
+
+
+## The problem: not reproducible
+
+- game of telephone, "i go to bed at ten" -> "i gotta bat in"
+
+## best of both worlds
+
+## Structured filters
+
+- we have columns, an operation, and an optional value
+- always 'and' filters, so order doesn't matter
+
+## Convert to code 
+
+- in polars and pandas, we can make templates for each filter
+- use method chains them together
+- base class for general conversions, specialized for polars and pandas
+
+## 
+
+- used some typescript to build a button to show edits, add a copy buutton, voila!
+- this was made inside Positron, but you can also make regular VSCode extensions as well if there are pieces of UI you'd like to build on!
+- the harmony between UI and code templates is really nice to help people (or just yourself!) from retyping the same code over and over again
+
+## A happy ending
+
+- added a button 
+- thinking about places where the cycle of reproducibility is broken
